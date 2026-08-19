@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 3: Administración de Ingresos</title>
+  <style>
+    :root { --color-primary: #1b4332; --color-secondary: #2d6a4f; --color-accent: #52b788; --color-light: #d8f3dc; --color-bg: #f8f9fa; --color-text: #2b2d42; --color-white: #ffffff; --shadow: 0 4px 15px rgba(0,0,0,0.08); --radius: 12px; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+    header { background-color: var(--color-primary); color: var(--color-white); padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow); }
+    .header-container { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+    .logo { font-size: 1.6rem; font-weight: bold; color: var(--color-accent); margin-bottom: 0.8rem; }
+    nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    nav a { color: var(--color-white); text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 20px; transition: all 0.3s; font-size: 0.95rem; }
+    nav a:hover, nav a.active { background-color: var(--color-secondary); color: var(--color-light); }
+    main { max-width: 1000px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+    .card { background: var(--color-white); padding: 1.8rem; border-radius: var(--radius); box-shadow: var(--shadow); border-top: 4px solid var(--color-accent); }
+    .card h3 { color: var(--color-primary); margin-bottom: 0.8rem; }
+    .interactive-section { background: var(--color-white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); margin: 2rem 0; border: 1px solid #e9ecef; }
+    .form-group { margin-bottom: 1.2rem; }
+    .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+    .form-group input { width: 100%; padding: 0.8rem; border: 1px solid #ccc; border-radius: 8px; font-size: 1rem; }
+    .btn { display: inline-block; background-color: var(--color-secondary); color: var(--color-white); padding: 0.8rem 1.8rem; border-radius: 25px; font-weight: bold; text-decoration: none; border: none; cursor: pointer; }
+    .btn-highlight { background-color: var(--color-accent); color: var(--color-primary); }
+    .navigation-buttons { display: flex; justify-content: space-between; margin-top: 2.5rem; gap: 15px; }
+    .result-box { margin-top: 1.5rem; padding: 1.2rem; border-radius: 8px; background-color: var(--color-light); color: var(--color-primary); font-weight: 600; border-left: 5px solid var(--color-accent); }
+    footer { background-color: var(--color-primary); color: var(--color-white); text-align: center; padding: 1.5rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">Finanzas Personales</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ingresos.html">Ingresos</a></li>
+          <li><a href="administracion.html" class="active">Administración</a></li>
+          <li><a href="ahorro.html">Ahorro</a></li>
+          <li><a href="estrategias.html">Estrategias</a></li>
+          <li><a href="conclusion.html">Conclusión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h2>Principios de Gestión Presupuestaria</h2>
+
+    <div class="card" style="margin-top: 1rem;">
+      <p>Administrar los ingresos significa organizar conscientemente el destino de cada colón recibido. La regla de oro de la salud financiera consiste en <strong>nunca gastar más de lo que se recibe</strong>.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>Necesidades vs. Deseos</h3>
+        <p><strong>Necesidades:</strong> Gastos indispensables (comida, transporte, materiales escolares).<br><br><strong>Deseos:</strong> Gustos o entretenimiento opcionales.</p>
+      </div>
+      <div class="card">
+        <h3>El Presupuesto Personal</h3>
+        <p>Es una herramienta de planificación donde anotas tus ingresos esperados y proyectas tus gastos del mes para garantizar un saldo positivo.</p>
+      </div>
+    </div>
+
+    <div class="interactive-section">
+      <h3>Calculadora de Presupuesto Personal</h3>
+      
+      <div class="form-group">
+        <label for="pres-ingreso">Ingreso Total Mensual (₡):</label>
+        <input type="number" id="pres-ingreso" placeholder="Ej: 300000">
+      </div>
+
+      <div class="form-group">
+        <label for="pres-necesidades">Gastos Necesarios Obligatorios (₡):</label>
+        <input type="number" id="pres-necesidades" placeholder="Ej: 150000">
+      </div>
+
+      <div class="form-group">
+        <label for="pres-personales">Gastos Personales / Gustos (₡):</label>
+        <input type="number" id="pres-personales" placeholder="Ej: 50000">
+      </div>
+
+      <div class="form-group">
+        <label for="pres-ahorro">Monto Destinado al Ahorro (₡):</label>
+        <input type="number" id="pres-ahorro" placeholder="Ej: 50000">
+      </div>
+
+      <button class="btn" onclick="calcularPresupuesto()">Calcular Dinero Disponible</button>
+
+      <div id="resultado-presupuesto" class="result-box">
+        Ingresa los montos para calcular tu balance financiero.
+      </div>
+    </div>
+
+    <div class="navigation-buttons">
+      <a href="ingresos.html" class="btn">&larr; Volver a Ingresos</a>
+      <a href="ahorro.html" class="btn btn-highlight">Ir a Página 4: El Ahorro &rarr;</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Proyecto de Informática | Educación Financiera Escolar</p>
+  </footer>
+
+  <script>
+    function calcularPresupuesto() {
+      const ingreso = parseFloat(document.getElementById('pres-ingreso').value) || 0;
+      const necesidades = parseFloat(document.getElementById('pres-necesidades').value) || 0;
+      const personales = parseFloat(document.getElementById('pres-personales').value) || 0;
+      const ahorro = parseFloat(document.getElementById('pres-ahorro').value) || 0;
+      const resultado = document.getElementById('resultado-presupuesto');
+
+      if (ingreso <= 0) {
+        resultado.innerHTML = '<span style="color:#d90429;">⚠️ Por favor ingrese un ingreso válido.</span>';
+        return;
+      }
+
+      const totalGastos = necesidades + personales + ahorro;
+      const disponible = ingreso - totalGastos;
+
+      if (disponible >= 0) {
+        resultado.innerHTML = `• Ingreso: ₡${ingreso.toLocaleString('es-CR')}<br>• Gastos + Ahorro: ₡${totalGastos.toLocaleString('es-CR')}<br><strong style="color:#2d6a4f;">• Saldo Disponible Restante: ₡${disponible.toLocaleString('es-CR')}</strong>`;
+      } else {
+        resultado.innerHTML = `• Ingreso: ₡${ingreso.toLocaleString('es-CR')}<br>• Gastos + Ahorro: ₡${totalGastos.toLocaleString('es-CR')}<br><strong style="color:#d90429;">• Déficit: ₡${disponible.toLocaleString('es-CR')} (Tus gastos superan tus ingresos)</strong>`;
+      }
+    }
+  </script>
+</body>
+</html>

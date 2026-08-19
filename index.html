@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 1: Inicio - Proyecto de Finanzas</title>
+  <style>
+    :root { --color-primary: #1b4332; --color-secondary: #2d6a4f; --color-accent: #52b788; --color-light: #d8f3dc; --color-bg: #f8f9fa; --color-text: #2b2d42; --color-white: #ffffff; --shadow: 0 4px 15px rgba(0,0,0,0.08); --radius: 12px; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+    header { background-color: var(--color-primary); color: var(--color-white); padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow); }
+    .header-container { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+    .logo { font-size: 1.6rem; font-weight: bold; color: var(--color-accent); margin-bottom: 0.8rem; }
+    nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    nav a { color: var(--color-white); text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 20px; transition: all 0.3s; font-size: 0.95rem; }
+    nav a:hover, nav a.active { background-color: var(--color-secondary); color: var(--color-light); }
+    main { max-width: 1000px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    .hero { background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: var(--color-white); padding: 3rem 2rem; border-radius: var(--radius); text-align: center; margin-bottom: 2rem; }
+    .hero h1 { font-size: 2.2rem; margin-bottom: 1rem; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+    .card { background: var(--color-white); padding: 1.8rem; border-radius: var(--radius); box-shadow: var(--shadow); border-top: 4px solid var(--color-accent); }
+    .card h3 { color: var(--color-primary); margin-bottom: 0.8rem; }
+    .btn { display: inline-block; background-color: var(--color-secondary); color: var(--color-white); padding: 0.8rem 1.8rem; border-radius: 25px; font-weight: bold; text-decoration: none; border: none; cursor: pointer; }
+    .btn-highlight { background-color: var(--color-accent); color: var(--color-primary); }
+    footer { background-color: var(--color-primary); color: var(--color-white); text-align: center; padding: 1.5rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">Finanzas Personales</div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Inicio</a></li>
+          <li><a href="ingresos.html">Ingresos</a></li>
+          <li><a href="administracion.html">Administración</a></li>
+          <li><a href="ahorro.html">Ahorro</a></li>
+          <li><a href="estrategias.html">Estrategias</a></li>
+          <li><a href="conclusion.html">Conclusión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Administración de los Ahorros e Ingresos Personales</h1>
+      <p>Aprende a gestionar tus recursos monetarios de forma inteligente y asegura tu estabilidad económica futura.</p>
+    </div>
+
+    <div class="card">
+      <h2>Bienvenido al Proyecto de Educación Financiera</h2>
+      <p style="margin-top:0.8rem;">El manejo adecuado del dinero es una habilidad fundamental para la vida diaria. A través de este portal interactivo aprenderás a categorizar tus entradas económicas, estructurar presupuestos eficientes, fijar metas de ahorro sostenibles y desarrollar hábitos organizativos saludables.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>1. Identificar</h3>
+        <p>Conoce la naturaleza de tus entradas de dinero y la regularidad con la que las recibes.</p>
+      </div>
+      <div class="card">
+        <h3>2. Organizar</h3>
+        <p>Aprende a distinguir requerimientos esenciales de consumo personal y deseos opcionales.</p>
+      </div>
+      <div class="card">
+        <h3>3. Proyectar</h3>
+        <p>Establece planes cuantitativos y alcanzables para cumplir tus metas financieras con orden.</p>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 2.5rem;">
+      <a href="ingresos.html" class="btn btn-highlight">Ir a Página 2: Ingresos Personales &rarr;</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Proyecto de Informática | Educación Financiera Escolar</p>
+  </footer>
+</body>
+</html>

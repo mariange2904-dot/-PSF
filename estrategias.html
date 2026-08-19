@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página 5: Estrategias Financieras</title>
+  <style>
+    :root { --color-primary: #1b4332; --color-secondary: #2d6a4f; --color-accent: #52b788; --color-light: #d8f3dc; --color-bg: #f8f9fa; --color-text: #2b2d42; --color-white: #ffffff; --shadow: 0 4px 15px rgba(0,0,0,0.08); --radius: 12px; }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+    header { background-color: var(--color-primary); color: var(--color-white); padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: var(--shadow); }
+    .header-container { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+    .logo { font-size: 1.6rem; font-weight: bold; color: var(--color-accent); margin-bottom: 0.8rem; }
+    nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+    nav a { color: var(--color-white); text-decoration: none; font-weight: 500; padding: 0.5rem 1rem; border-radius: 20px; transition: all 0.3s; font-size: 0.95rem; }
+    nav a:hover, nav a.active { background-color: var(--color-secondary); color: var(--color-light); }
+    main { max-width: 1000px; width: 100%; margin: 2rem auto; padding: 0 1.5rem; flex: 1; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+    .card { background: var(--color-white); padding: 1.8rem; border-radius: var(--radius); box-shadow: var(--shadow); border-top: 4px solid var(--color-accent); }
+    .card h3 { color: var(--color-primary); margin-bottom: 0.8rem; }
+    .interactive-section { background: var(--color-white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); margin: 2rem 0; border: 1px solid #e9ecef; }
+    .btn { display: inline-block; background-color: var(--color-secondary); color: var(--color-white); padding: 0.8rem 1.8rem; border-radius: 25px; font-weight: bold; text-decoration: none; border: none; cursor: pointer; }
+    .btn-highlight { background-color: var(--color-accent); color: var(--color-primary); }
+    .navigation-buttons { display: flex; justify-content: space-between; margin-top: 2.5rem; gap: 15px; }
+    .tip-box { background: var(--color-light); border-left: 5px solid var(--color-secondary); padding: 1.5rem; border-radius: 0 var(--radius) var(--radius) 0; margin-top: 1rem; min-height: 80px; font-size: 1.1rem; display: flex; align-items: center; }
+    footer { background-color: var(--color-primary); color: var(--color-white); text-align: center; padding: 1.5rem; margin-top: 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="logo">Finanzas Personales</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ingresos.html">Ingresos</a></li>
+          <li><a href="administracion.html">Administración</a></li>
+          <li><a href="ahorro.html">Ahorro</a></li>
+          <li><a href="estrategias.html" class="active">Estrategias</a></li>
+          <li><a href="conclusion.html">Conclusión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h2>Estrategias Prácticas para Administrar el Dinero</h2>
+
+    <div class="card-grid">
+      <div class="card">
+        <h3>1. Registrar Gastos</h3>
+        <p>Anota todos tus consumos diarios para identificar y corregir los "gastos hormiga".</p>
+      </div>
+      <div class="card">
+        <h3>2. Evitar Compras Impulsivas</h3>
+        <p>Aplica la regla de esperar 48 horas antes de hacer una compra no planificada.</p>
+      </div>
+      <div class="card">
+        <h3>3. Comparar Precios</h3>
+        <p>Revisa opciones e incentivos de costo-beneficio antes de realizar un pago.</p>
+      </div>
+      <div class="card">
+        <h3>4. Págate Primero</h3>
+        <p>Separa la cuota destinada al ahorro apenas recibas dinero, antes de comenzar a gastar.</p>
+      </div>
+    </div>
+
+    <div class="interactive-section">
+      <h3>Generador de Consejos Financieros</h3>
+      
+      <div class="tip-box" id="texto-consejo">
+        Haz clic en el botón para recibir un consejo práctico.
+      </div>
+
+      <div style="margin-top: 1.2rem;">
+        <button class="btn" onclick="mostrarConsejo()">Generar Nuevo Consejo</button>
+      </div>
+    </div>
+
+    <div class="navigation-buttons">
+      <a href="ahorro.html" class="btn">&larr; Volver a Ahorro</a>
+      <a href="conclusion.html" class="btn btn-highlight">Ir a Página 6: Conclusión &rarr;</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 - Proyecto de Informática | Educación Financiera Escolar</p>
+  </footer>
+
+  <script>
+    const consejos = [
+      "Aplica la regla 50/30/20: 50% para necesidades, 30% para gustos y 20% para ahorro.",
+      "Espera 48 horas antes de comprar un capricho para evitar decisiones impulsivas.",
+      "Registra cada pequeña compra; los 'gastos hormiga' suman grandes montos al mes.",
+      "Construye un fondo de emergencia de al menos 3 meses de tus gastos obligatorios.",
+      "Compara precios entre varias tiendas antes de realizar un gasto fuerte."
+    ];
+
+    function mostrarConsejo() {
+      const idx = Math.floor(Math.random() * consejos.length);
+      document.getElementById('texto-consejo').textContent = consejos[idx];
+    }
+  </script>
+</body>
+</html>
